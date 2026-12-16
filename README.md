@@ -15,7 +15,7 @@ Independent developer tools & e-commerce engineering studio building **serverles
 | **[onyxcine-pdf-mcp](https://github.com/THANGHYPER/onyxcine-pdf-mcp)** | Zero-dependency MIT MCP server for Claude Desktop / Cursor + `3` production n8n 2.x Bearer Auth workflows (`invoice`, `ai-report`, `og-card`) | `npx -y onyxcine-pdf-mcp` |
 | **[n8n-nodes-onyxcine-pdf](https://github.com/THANGHYPER/n8n-nodes-onyxcine-pdf)** | Native n8n community node to render HTML, Markdown, URLs, or typed JSON templates into A4 PDFs & `1200x630` OG PNG cards without Docker Gotenberg | `npm i n8n-nodes-onyxcine-pdf` |
 | **[onyxcine-pdf](https://github.com/THANGHYPER/onyxcine-pdf)** | Zero-dependency TypeScript/JavaScript SDK for Cloudflare Workers, Next.js App Router, and Node.js (`0 KB` Chromium bundle) | `npm i onyxcine-pdf` |
-| **[onyxcine-pdf-action](https://github.com/THANGHYPER/onyxcine-pdf-action)** | Zero-dependency GitHub Action (`@v1`) to render release-notes PDFs, invoices & `1200x630` OG images in CI/CD without Puppeteer or Docker | `uses: THANGHYPER/onyxcine-pdf-action@v1` |
+| **[onyxcine-pdf-action](https://github.com/THANGHYPER/onyxcine-pdf-action)** | Zero-dependency GitHub Action (`@v1`) to render release-notes PDFs, invoices & `1200x630` OG images in CI/CD without Puppeteer or Docker | [GitHub Marketplace](https://github.com/marketplace/actions/onyxcine-pdf-og-image-generator) · `uses: THANGHYPER/onyxcine-pdf-action@v1` |
 | **[nextjs-invoice-pdf-templates](https://github.com/THANGHYPER/nextjs-invoice-pdf-templates)** | `6` typed commercial JSON templates & Next.js App Router starter (`invoice`, `receipt`, `ai-report`, `proposal`, `certificate`, `og-card`) | [GitHub Starter](https://github.com/THANGHYPER/nextjs-invoice-pdf-templates) |
 
 ---
