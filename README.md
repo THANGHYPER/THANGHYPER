@@ -3,7 +3,7 @@
 Independent developer tools & e-commerce engineering studio building **serverless HTML/JSON-to-PDF infrastructure** (Cloudflare Workers + D1 + Browser Rendering), **zero-dependency MIT MCP servers**, **n8n 2.x community nodes**, and **100% browser-local Shopify CSV utilities**.
 
 - Website: **https://onyxcine.com**
-- PDF API Playground & Benchmark (`50 free renders/mo`, no card): **https://onyxcine.com/pdf** · [Docs](https://onyxcine.com/pdf/docs) · [Live Benchmark](https://onyxcine.com/pdf/benchmark)
+- PDF API Playground & Benchmark (`50 free renders/mo`, no card, code `FOUNDING15` for 15% off direct plans): **https://onyxcine.com/pdf** · [Docs](https://onyxcine.com/pdf/docs) · [Live Benchmark](https://onyxcine.com/pdf/benchmark) · [**RapidAPI Hub (1-Click PayPal/Card)**](https://rapidapi.com/StudioOnyxcine/api/onyxcine-pdf-og-image-api)
 - Support: `nick@onyxcine.com` · `support@onyxcine.com`
 
 ---
